@@ -1,4 +1,5 @@
 'use client';
+import logo from './logo.png';
 import dynamic from 'next/dynamic';
 import { useCallback, useEffect, useRef, useState } from 'react';
 import PinDialog from './PinDialog';
@@ -100,7 +101,7 @@ export default function Board({ initialHtml, initialUpdatedAt }) {
   return (
     <>
       <header className="nav">
-       <span className="logo" onClick={tapLogo}><img src="logo.png" alt="trimeka" draggable="false"/></span>
+       <span className="logo" onClick={tapLogo}><img src={logo.src} alt="trimeka" draggable="false"/></span>
         <span className="nav-r">Papan Publik</span>
       </header>
 
